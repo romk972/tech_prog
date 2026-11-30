@@ -1,0 +1,14 @@
+#ADMIN
+surname
+name
+patronimic
+post
+phone
+area
+
+#TEACHER
+test1
+test2
+test1
+g1, g2, g3
+s1, s2, s3
